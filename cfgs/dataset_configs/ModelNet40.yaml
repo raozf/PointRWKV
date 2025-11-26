@@ -1,0 +1,5 @@
+NAME: ModelNet
+DATA_PATH: /home/raozf/data/modelnet/
+N_POINTS: 2048
+NUM_CATEGORY: 40
+USE_NORMALS: FALSE
